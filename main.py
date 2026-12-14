@@ -39,16 +39,16 @@ app = FastAPI(
     version="1.0.0"
 )
 
+#cors 
+from fastapi.middleware.cors import CORSMiddleware
 
-# CORS Configuration
-# CORS Configuration
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5500",
         "http://127.0.0.1:5500",
-        "https://mysmarthostelsystem.netlify.app",
-        "https://my-smart-hostel-system.netlify.app"
+        "https://my-smart-hostel-system.netlify.app",
+        "https://mysmarthostelsystem.netlify.app"
     ],
     allow_credentials=True,
     allow_methods=["*"],
