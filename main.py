@@ -47,13 +47,13 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:5500",
         "http://127.0.0.1:5500",
-        "https://mysmarthostelsystem.netlify.app"
+        "https://mysmarthostelsystem.netlify.app",
+        "https://my-smart-hostel-system.netlify.app"
     ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
 
 # Register Routers
 app.include_router(auth_router.router)
