@@ -19,17 +19,14 @@ import models
 
 from models import Student, Room, Bed, Fee
 
-from routers import (
-    auth_router,
-    students,
-    rooms,
-    attendance,
-    fees,
-    complaints,
-    notices,
-    leave
-)
-
+import auth_router
+import students
+import rooms
+import attendance
+import fees
+import complaints
+import notices
+import leave
 
 # Create database tables
 Base.metadata.create_all(bind=engine)
